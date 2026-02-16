@@ -1,0 +1,1 @@
+# PostgreSQL-Interview-Questions-and-SQL-Practice-for-Data-Analyst
